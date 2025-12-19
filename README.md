@@ -6,6 +6,8 @@ A real-time financial news dashboard that analyzes stock market headlines using 
 
 This dashboard fetches financial news from the Massive.com News API and uses a custom Hugging Face FinBERT model to classify news articles and predict the likely direction of stock prices. The model classifies news as predicting positive, negative, or neutral stock movement. Built with Next.js 16, it provides a clean, modern interface for monitoring financial news and understanding how news might impact stock prices.
 
+**Project Introduction Video**: https://www.youtube.com/watch?v=bsk--JPgai8
+
 ## Features
 
 - **Real-time News Fetching**: Automatically fetches news from the last 24 hours for any of 100+ predefined stock tickers
